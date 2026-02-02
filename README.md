@@ -120,6 +120,74 @@ python script_name.py
 - **PostgreSQL** - Database backend
 - **Docker** - Containerization (docker-compose.yml available)
 
+## Configuration & API Keys
+
+### Setting up Environment Variables
+
+Create a `.env` file in the root directory or within each project subdirectory:
+
+```bash
+cp .env.example .env  # if available
+# or create a new .env file
+touch .env
+```
+
+### API Keys Required
+
+#### Groq API Key (Free LLM Access)
+1. Visit [Groq Console](https://console.groq.com)
+2. Sign up for a free account
+3. Navigate to **API Keys** section
+4. Create a new API key
+5. Add to `.env`:
+```bash
+GROQ_API_KEY=your_groq_api_key_here
+```
+
+#### OpenAI API Key (Optional)
+1. Visit [OpenAI Platform](https://platform.openai.com/api-keys)
+2. Sign up or log in
+3. Create a new API key
+4. Add to `.env`:
+```bash
+OPENAI_API_KEY=your_openai_api_key_here
+```
+
+#### LangSmith API Key (Optional - for tracing)
+1. Visit [LangSmith](https://smith.langchain.com)
+2. Sign up for free account
+3. Get your API key from settings
+4. Add to `.env`:
+```bash
+LANGSMITH_API_KEY=your_langsmith_api_key_here
+LANGSMITH_TRACING=true
+LANGSMITH_PROJECT=your_project_name
+```
+
+#### Other Common Keys
+```bash
+# PostgreSQL Connection (for database projects)
+DATABASE_URL=postgresql://user:password@localhost:5432/dbname
+
+# Other LLM Providers
+ANTHROPIC_API_KEY=your_anthropic_api_key
+HUGGINGFACE_API_KEY=your_huggingface_api_key
+```
+
+### Loading Environment Variables
+
+The `.env` file is automatically loaded by most projects. If not, add this to your Python code:
+
+```python
+from dotenv import load_dotenv
+import os
+
+load_dotenv()  # Load from .env file
+api_key = os.getenv("GROQ_API_KEY")
+```
+
+**Important:** Never commit `.env` files to version control. It's already in `.gitignore`.
+
 ## Notes
 
 - Each subdirectory is a self-contained project with its own requirements
