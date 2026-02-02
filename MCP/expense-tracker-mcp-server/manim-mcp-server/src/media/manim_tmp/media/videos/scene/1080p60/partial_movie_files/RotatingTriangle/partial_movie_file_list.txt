@@ -1,0 +1,4 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/prateeks/Documents/Work/CampusX/MCP/expense-tracker-mcp-server/manim-mcp-server/src/media/manim_tmp/media/videos/scene/1080p60/partial_movie_files/RotatingTriangle/3977891868_2001119119_223132457.mp4'
+file 'file:/Users/prateeks/Documents/Work/CampusX/MCP/expense-tracker-mcp-server/manim-mcp-server/src/media/manim_tmp/media/videos/scene/1080p60/partial_movie_files/RotatingTriangle/2852726489_3809656763_2402224217.mp4'
+file 'file:/Users/prateeks/Documents/Work/CampusX/MCP/expense-tracker-mcp-server/manim-mcp-server/src/media/manim_tmp/media/videos/scene/1080p60/partial_movie_files/RotatingTriangle/2852726489_2688965532_1634486011.mp4'
